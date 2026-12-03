@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>THE BOARD MODEL MANAGEMENT | Founded by Adama Jobe</title>
   <meta name="description" content="THE BOARD MODEL MANAGEMENT. International high-fashion modeling agency founded by Adama Jobe. Women, Men, Development, Campaigns, and Editorial." />
+  <link rel="icon" type="image/png" href="assets/tb-logo.png" />
 
   <!-- Fonts: Editorial Serif, Clean Grotesk Sans, Precision Monospace -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -237,6 +238,39 @@
       transform: translateY(0) scale(1);
     }
 
+    /* Animated Official Logo Preloader */
+    #sitePreloader {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background-color: #000000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+    #sitePreloader.is-done {
+      opacity: 0;
+      transform: translateY(-4%);
+      pointer-events: none;
+    }
+    .preloader-logo {
+      animation: preloaderPulse 1.1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .preloader-bar-fill {
+      animation: preloaderFill 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes preloaderPulse {
+      0% { opacity: 0; transform: scale(0.92); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes preloaderFill {
+      0% { transform: scaleX(0); }
+      100% { transform: scaleX(1); }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       .hero-slide,
       .kinetic-char,
@@ -253,6 +287,17 @@
 </head>
 <body class="bg-pureblack text-purewhite selection:bg-purewhite selection:text-pureblack">
 
+  <!-- Animated Official Logo Preloader -->
+  <div id="sitePreloader" aria-hidden="true">
+    <div class="flex flex-col items-center gap-6 px-6">
+      <img src="assets/tb-logo.png" alt="THE BOARD Official Logo" class="preloader-logo h-14 sm:h-16 w-auto invert select-none" />
+      <div class="w-40 h-px bg-white/15 overflow-hidden">
+        <div class="preloader-bar-fill w-full h-full bg-purewhite origin-left"></div>
+      </div>
+      <span class="font-mono text-[9px] uppercase tracking-[0.34em] text-silver">THE BOARD MODEL MANAGEMENT</span>
+    </div>
+  </div>
+
   <!-- =========================================================
        STICKY GLASSMORPHIC NAVIGATION
   ========================================================== -->
@@ -260,6 +305,8 @@
     <div class="max-w-[1440px] mx-auto px-6 md:px-10 h-16 md:h-20 flex items-center justify-between">
       <!-- Brand Wordmark -->
       <a href="#top" class="magnetic-btn group flex items-center gap-3 focus:outline-none" data-strength="0.18">
+        <img src="assets/tb-logo.png" alt="THE BOARD Official Logo" class="h-7 md:h-8 w-auto invert" />
+        <span class="w-px h-6 bg-white/20 hidden sm:block"></span>
         <span class="font-serif text-xl md:text-2xl tracking-[0.22em] font-medium text-purewhite">THE BOARD</span>
       </a>
 
@@ -689,8 +736,13 @@
 
         <!-- Brand, Official Scouting Safety Notice & Social Logos -->
         <div data-aos="fade-up" class="md:col-span-5">
-          <div class="font-serif text-2xl tracking-[0.2em] uppercase text-purewhite">THE BOARD</div>
-          <div class="font-serif italic text-sm text-silver mt-1">Founded by Adama Jobe</div>
+          <div class="flex items-center gap-3">
+            <img src="assets/tb-logo.png" alt="THE BOARD Official Logo" class="h-8 w-auto invert" />
+            <div>
+              <div class="font-serif text-2xl tracking-[0.2em] uppercase text-purewhite leading-none">THE BOARD</div>
+              <div class="font-serif italic text-sm text-silver mt-1">Founded by Adama Jobe</div>
+            </div>
+          </div>
 
           <div class="mt-6 p-4 border border-white/10 bg-obsidian">
             <p class="font-mono text-[10px] uppercase tracking-[0.22em] text-purewhite mb-2">Official Scouting &amp; Anti-Scam Notice</p>
@@ -812,6 +864,21 @@
 
       // Set Year
       document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+      // Dismiss Preloader
+      const preloader = document.getElementById('sitePreloader');
+      if (preloader) {
+        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const hidePreloader = () => {
+          preloader.classList.add('is-done');
+          setTimeout(() => preloader.remove(), 750);
+        };
+        if (reduced) {
+          preloader.remove();
+        } else {
+          setTimeout(hidePreloader, 850);
+        }
+      }
 
       // Initialize AOS (Animate On Scroll)
       if (typeof AOS !== 'undefined') {
