@@ -364,12 +364,6 @@
        SECTION 1: STATEMENT HERO (100VH) - FOUNDER FEATURED FIRST
   ========================================================== -->
   <section id="top" class="relative h-screen min-h-[720px] w-full overflow-hidden flex flex-col justify-between">
-    <!-- Optional CMS-Controlled Looping Video Background Layer -->
-    <div id="heroVideoLayer" class="hidden absolute inset-0 z-0 overflow-hidden bg-pureblack">
-      <video id="heroBgVideo" autoplay muted loop playsinline class="w-full h-full object-cover object-[center_28%] grayscale contrast-110 opacity-85"></video>
-      <div class="absolute inset-0 bg-gradient-to-b from-pureblack/55 via-pureblack/20 to-pureblack/85"></div>
-    </div>
-
     <!-- Rotating Full-Screen Editorial Slideshow -->
     <div id="heroSlideshow" class="absolute inset-0 z-0">
       <div class="hero-slide active hero-founder-backdrop">
@@ -896,20 +890,6 @@
   <script>
     (function () {
       'use strict';
-
-      // Hero Media Mode (CMS-controlled: 'portrait'/'slideshow' | 'video')
-      const heroConfig = window.THE_BOARD_DATA ? window.THE_BOARD_DATA.heroConfig : null;
-      if (heroConfig && heroConfig.mode === 'video' && heroConfig.videoUrl) {
-        const slideshow = document.getElementById('heroSlideshow');
-        const videoLayer = document.getElementById('heroVideoLayer');
-        if (slideshow && videoLayer) {
-          slideshow.classList.add('hidden');
-          const vid = document.getElementById('heroBgVideo');
-          vid.src = heroConfig.videoUrl;
-          if (heroConfig.videoPoster) vid.poster = heroConfig.videoPoster;
-          videoLayer.classList.remove('hidden');
-        }
-      }
 
       // Set Year
       document.getElementById('currentYear').textContent = new Date().getFullYear();
