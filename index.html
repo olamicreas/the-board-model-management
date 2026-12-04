@@ -370,24 +370,24 @@
   <section id="top" class="relative h-screen min-h-[720px] w-full overflow-hidden flex flex-col justify-between">
     <!-- Rotating Full-Screen Editorial Slideshow -->
     <div id="heroSlideshow" class="absolute inset-0 z-0">
-      <div class="hero-slide active hero-founder-backdrop">
-        <img
-          src="assets/founder-adama-jobe-hero.jpg"
-          onerror="this.onerror=null; this.src='assets/founder-adama-jobe.png';"
-          alt="Adama Jobe, Founder of THE BOARD MODEL MANAGEMENT"
-          class="hero-founder-img"
-          fetchpriority="high"
-          decoding="async"
-        />
-      </div>
-      <div class="hero-slide">
-        <img src="assets/hero-slide-2.jpg" alt="High fashion studio editorial portrait" class="hero-slide-color object-cover object-top" loading="lazy" decoding="async" />
+      <div class="hero-slide active">
+        <img src="assets/hero-slide-2.jpg" alt="High fashion studio editorial portrait" class="hero-slide-color object-cover object-top" fetchpriority="high" decoding="async" />
       </div>
       <div class="hero-slide">
         <img src="assets/hero-slide-3.jpg" alt="Architectural color fashion editorial" class="hero-slide-color object-cover object-center" loading="lazy" decoding="async" />
       </div>
       <div class="hero-slide">
         <img src="assets/hero-slide-4.jpg" alt="Sculptural studio chair editorial portrait" class="hero-slide-color object-cover object-center" loading="lazy" decoding="async" />
+      </div>
+      <div class="hero-slide hero-founder-backdrop">
+        <img
+          src="assets/founder-adama-jobe-hero.jpg"
+          onerror="this.onerror=null; this.src='assets/founder-adama-jobe.png';"
+          alt="Adama Jobe, Founder of THE BOARD MODEL MANAGEMENT"
+          class="hero-founder-img"
+          loading="lazy"
+          decoding="async"
+        />
       </div>
       <!-- Editorial Vignette -->
       <div class="absolute inset-0 bg-gradient-to-b from-pureblack/55 via-pureblack/15 to-pureblack/85"></div>
