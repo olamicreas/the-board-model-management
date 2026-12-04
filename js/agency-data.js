@@ -1,7 +1,7 @@
 (function () {
   const DEFAULT_DATA = {
     heroConfig: {
-      mode: 'video', // 'portrait' | 'video' | 'slideshow'
+      mode: 'portrait', // 'portrait' | 'video' | 'slideshow'
       videoUrl: 'assets/hero-reel.mp4',
       videoPoster: 'assets/founder-adama-jobe-hero.jpg',
       slideshowImages: [
