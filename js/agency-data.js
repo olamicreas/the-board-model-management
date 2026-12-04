@@ -1,9 +1,9 @@
 (function () {
   const DEFAULT_DATA = {
     heroConfig: {
-      mode: 'portrait', // 'portrait' | 'video' | 'slideshow'
-      videoUrl: 'https://assets.mixkit.co/videos/preview/mixkit-fashion-model-posing-in-a-dark-studio-39878-large.mp4',
-      videoPoster: 'assets/founder-adama-jobe-hero-light.jpg',
+      mode: 'video', // 'portrait' | 'video' | 'slideshow'
+      videoUrl: 'assets/hero-reel.mp4',
+      videoPoster: 'assets/founder-adama-jobe-hero.jpg',
       slideshowImages: [
         'assets/founder-adama-jobe-hero.jpg',
         'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1400&q=80',
@@ -50,8 +50,8 @@
             { src: 'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1200&q=85', caption: 'Atelier Capsule — Global Print' }
           ],
           videos: [
-            { src: 'https://assets.mixkit.co/videos/preview/mixkit-fashion-model-posing-in-a-dark-studio-39878-large.mp4', poster: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=80', caption: 'Paris Studio Motion Reel — AW26' },
-            { src: 'https://assets.mixkit.co/videos/preview/mixkit-woman-walking-on-a-fashion-runway-39875-large.mp4', poster: 'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1000&q=80', caption: 'Milan Runway Walk — Finale' }
+            { src: '../assets/hero-reel.mp4', poster: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=80', caption: 'Paris Studio Motion Reel — AW26' },
+            { src: '../assets/hero-reel.mp4', poster: 'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1000&q=80', caption: 'Milan Runway Walk — Finale' }
           ]
         }
       },
@@ -90,7 +90,7 @@
             { src: 'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1200&q=85', caption: 'Global Eyewear & Beauty — AW26' }
           ],
           videos: [
-            { src: 'https://assets.mixkit.co/videos/preview/mixkit-fashion-model-posing-in-a-dark-studio-39878-large.mp4', poster: 'https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1000&q=80', caption: 'London Beauty Motion Study' }
+            { src: '../assets/hero-reel.mp4', poster: 'https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1000&q=80', caption: 'London Beauty Motion Study' }
           ]
         }
       },
@@ -203,7 +203,7 @@
             { src: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1200&q=85', caption: 'Menswear Tailoring AW26' }
           ],
           videos: [
-            { src: 'https://assets.mixkit.co/videos/preview/mixkit-man-in-a-black-suit-posing-in-a-studio-39879-large.mp4', poster: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1000&q=80', caption: 'Savile Row Tailoring Motion Film' }
+            { src: '../assets/hero-reel.mp4', poster: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1000&q=80', caption: 'Savile Row Tailoring Motion Film' }
           ]
         }
       },
@@ -353,7 +353,7 @@
             { src: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=85', caption: 'New Faces Capsule' }
           ],
           videos: [
-            { src: 'https://assets.mixkit.co/videos/preview/mixkit-fashion-model-posing-in-a-dark-studio-39878-large.mp4', poster: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=1000&q=80', caption: 'New Faces Walk & Slate' }
+            { src: '../assets/hero-reel.mp4', poster: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=1000&q=80', caption: 'New Faces Walk & Slate' }
           ]
         }
       },
@@ -467,7 +467,7 @@
             { src: 'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1200&q=85', caption: 'Heritage Monochrome Capsule' }
           ],
           videos: [
-            { src: 'https://assets.mixkit.co/videos/preview/mixkit-fashion-model-posing-in-a-dark-studio-39878-large.mp4', poster: 'https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1000&q=80', caption: 'Banjul Studio Walk & Introduction' }
+            { src: '../assets/hero-reel.mp4', poster: 'https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1000&q=80', caption: 'Banjul Studio Walk & Introduction' }
           ]
         }
       },
