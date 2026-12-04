@@ -134,6 +134,10 @@
       filter: grayscale(100%) contrast(1.08) brightness(0.62);
     }
 
+    .hero-slide img.hero-slide-color {
+      filter: contrast(1.04) brightness(0.74);
+    }
+
     .hero-founder-backdrop {
       background: radial-gradient(circle at 50% 42%, #525252 0%, #262626 36%, #0d0d0d 68%, #000000 100%);
       display: flex;
@@ -377,13 +381,13 @@
         />
       </div>
       <div class="hero-slide">
-        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1400&q=80" alt="High fashion monochrome runway editorial" class="object-cover object-top" loading="lazy" decoding="async" />
+        <img src="assets/hero-slide-2.jpg" alt="High fashion studio editorial portrait" class="hero-slide-color object-cover object-top" loading="lazy" decoding="async" />
       </div>
       <div class="hero-slide">
-        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1400&q=80" alt="Monochrome studio fashion portrait" class="object-cover object-top" loading="lazy" decoding="async" />
+        <img src="assets/hero-slide-3.jpg" alt="Architectural color fashion editorial" class="hero-slide-color object-cover object-[center_22%]" loading="lazy" decoding="async" />
       </div>
       <div class="hero-slide">
-        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1400&q=80" alt="Men division black and white portrait" class="object-cover object-top" loading="lazy" decoding="async" />
+        <img src="assets/hero-slide-4.jpg" alt="Sculptural studio chair editorial portrait" class="hero-slide-color object-cover object-[center_20%]" loading="lazy" decoding="async" />
       </div>
       <!-- Editorial Vignette -->
       <div class="absolute inset-0 bg-gradient-to-b from-pureblack/55 via-pureblack/15 to-pureblack/85"></div>
@@ -433,7 +437,7 @@
       </div>
 
       <!-- Scroll Prompt -->
-      <a href="#campaign-archive" class="flex items-center gap-3 text-[10px] font-mono uppercase tracking-[0.24em] text-silver hover:text-purewhite transition-colors">
+      <a href="#bento-editorial" class="flex items-center gap-3 text-[10px] font-mono uppercase tracking-[0.24em] text-silver hover:text-purewhite transition-colors">
         <span class="hidden sm:inline">Scroll to Explore</span>
         <span class="w-px h-8 bg-gradient-to-b from-purewhite to-transparent block"></span>
       </a>
@@ -441,97 +445,9 @@
   </section>
 
   <!-- =========================================================
-       SECTION 2: CAMPAIGN ARCHIVE (CRISP EDITORIAL SPLIT)
+       SECTION 2: EDITORIAL JOURNAL & FEATURED BENTO GRID
   ========================================================== -->
-  <section id="campaign-archive" class="relative py-24 md:py-32 bg-pureblack border-y border-white/10 overflow-hidden">
-    <div class="max-w-[1440px] mx-auto px-6 md:px-10">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-
-        <!-- Left Column: Framed Editorial Campaign Diptych -->
-        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-12 gap-5 items-end">
-          <div
-            data-aos="zoom-out"
-            class="sm:col-span-8 campaign-frame glass-card overflow-hidden relative aspect-[4/5]"
-          >
-            <img
-              src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80"
-              alt="Sculptural monochrome campaign portrait"
-              class="w-full h-full object-cover object-top"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="absolute inset-0 bg-gradient-to-t from-pureblack/70 via-transparent to-pureblack/20 pointer-events-none"></div>
-            <div class="absolute bottom-5 left-5 right-5 flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.22em] text-mist">
-              <span>ARCHIVE / PLATE 01</span>
-              <span>PARIS STUDIO</span>
-            </div>
-          </div>
-
-          <div
-            data-aos="fade-up"
-            data-aos-delay="150"
-            class="sm:col-span-4 campaign-frame glass-card overflow-hidden relative aspect-[3/4]"
-          >
-            <img
-              src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80"
-              alt="Avant-garde editorial campaign look"
-              class="w-full h-full object-cover object-top"
-              loading="lazy"
-              decoding="async"
-            />
-            <div class="absolute inset-0 bg-gradient-to-t from-pureblack/75 via-transparent to-transparent pointer-events-none"></div>
-            <div class="absolute bottom-4 left-4 right-4 font-mono text-[10px] uppercase tracking-[0.2em] text-silver">
-              PLATE 02 / AW26
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Column: Editorial Narrative & CTA -->
-        <div class="lg:col-span-5 flex flex-col justify-between space-y-8">
-          <div data-aos="fade-up">
-            <span class="font-mono text-[10px] uppercase tracking-[0.26em] text-silver block mb-3">02 / CAMPAIGN ARCHIVE</span>
-            <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-light tracking-[0.05em] uppercase text-purewhite leading-[1.06]">
-              Sculptural Presence
-            </h2>
-          </div>
-
-          <p data-aos="fade-up" data-aos-delay="100" class="text-sm sm:text-base text-mist/80 leading-relaxed font-light max-w-lg">
-            Every face on THE BOARD is represented with editorial precision, global runway positioning, and long-term career architecture across Paris, Milan, London, and New York.
-          </p>
-
-          <div data-aos="fade-up" data-aos-delay="200" class="grid grid-cols-3 gap-4 py-5 border-y border-white/10 font-mono">
-            <div>
-              <span class="block text-[9px] uppercase tracking-[0.22em] text-ash mb-1">MARKETS</span>
-              <span class="text-xs text-purewhite tracking-[0.12em]">GLOBAL 04</span>
-            </div>
-            <div>
-              <span class="block text-[9px] uppercase tracking-[0.22em] text-ash mb-1">SEASON</span>
-              <span class="text-xs text-purewhite tracking-[0.12em]">AW26 / SS27</span>
-            </div>
-            <div>
-              <span class="block text-[9px] uppercase tracking-[0.22em] text-ash mb-1">FOCUS</span>
-              <span class="text-xs text-purewhite tracking-[0.12em]">EDITORIAL</span>
-            </div>
-          </div>
-
-          <div data-aos="fade-up" data-aos-delay="300" class="flex flex-wrap items-center gap-4">
-            <a href="./models/?slug=elena-v" class="magnetic-btn glass-pill px-7 py-4 text-[10px] font-mono uppercase tracking-[0.24em] text-purewhite hover:bg-purewhite hover:text-pureblack transition-colors" data-strength="0.28">
-              Inspect Campaign Look &nearr;
-            </a>
-            <a href="./women/" class="editorial-link font-mono text-[10px] uppercase tracking-[0.22em] text-silver hover:text-purewhite transition-colors py-2">
-              Explore Roster &rarr;
-            </a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================================
-       SECTION 3: EDITORIAL JOURNAL & FEATURED BENTO GRID
-  ========================================================== -->
-  <section id="bento-editorial" class="relative py-24 md:py-32 bg-obsidian">
+  <section id="bento-editorial" class="relative py-24 md:py-32 bg-obsidian border-t border-white/10">
     <div class="max-w-[1440px] mx-auto px-6 md:px-10">
       <!-- Section Header -->
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 pb-8 border-b border-white/10">
@@ -1342,7 +1258,7 @@
           <span class="font-mono text-[10px] uppercase tracking-[0.26em] text-ash">DIRECT INQUIRIES</span>
           <h3 class="font-serif text-3xl sm:text-4xl uppercase tracking-[0.04em] mt-2 mb-4">Contact Us</h3>
           <p class="text-xs text-silver leading-relaxed mb-6">
-            For runway bookings, editorial commissions, press, or general agency inquiries across London, Paris, Milan, and New York.
+            For runway bookings, editorial commissions, press, or general agency inquiries across New York and Banjul.
           </p>
           <form id="contactUsForm" class="space-y-4">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
